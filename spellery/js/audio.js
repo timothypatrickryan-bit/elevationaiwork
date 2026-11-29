@@ -223,6 +223,9 @@ function playRecorded(parts, mine) {
     let started = false;
     let watchdog = 0;
     const onPlaying = () => {
+      // The watchdog only guards the start. Once a recording is really playing
+      // it must go, or it would end "word, sentence, word" a few seconds in.
+      window.clearTimeout(watchdog);
       started = true;
     };
     const onEnded = () => {

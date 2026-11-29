@@ -8,7 +8,7 @@
 // megabytes and changes far less often than the code, so it is not fetched
 // again every time the game is updated.
 
-const VERSION = 'spellery-073682c576';
+const VERSION = 'spellery-3e484090d5';
 const ASSETS = [
   /* ASSETS:START */
   './',

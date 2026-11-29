@@ -8,7 +8,7 @@
 // megabytes and changes far less often than the code, so it is not fetched
 // again every time the game is updated.
 
-const VERSION = 'quillfire-e20e542bfb';
+const VERSION = 'quillfire-e4f9dde3b8';
 const ASSETS = [
   /* ASSETS:START */
   './',

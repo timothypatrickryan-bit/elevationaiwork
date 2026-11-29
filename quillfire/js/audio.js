@@ -459,6 +459,9 @@ export function speak(lines) {
     const stop = () => finish('stopped');
     settle = stop;
     const onPlaying = () => {
+      // The watchdog only guards the start. Once a line is really playing it
+      // must go, or it would end a run of lines a few seconds in.
+      window.clearTimeout(watchdog);
       if (!started) {
         started = true;
         tell(true);
