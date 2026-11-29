@@ -45,7 +45,7 @@ Any other static host works too (Cloudflare Pages, Netlify, S3) — just serve `
 
 ## Also in this repo
 
-Three separate, self-contained games for the iPad live here as well. None is
+Four separate, self-contained games for the iPad live here as well. None is
 part of the landing page or published by `render.yaml`; each README explains
 how to host it.
 
@@ -53,6 +53,8 @@ how to host it.
 - [`spellery/`](spellery/README.md): a spelling game.
 - [`quillfire/`](quillfire/README.md): a starship battle game that teaches
   English language arts.
+- [`read-the-game/`](read-the-game/README.md): a soccer manager game that
+  builds reading comprehension.
 
 ## Open items before going live
 

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- An open book whose two pages are the two halves of a soccer field. -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16264a"/>
+      <stop offset="1" stop-color="#0b1220"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#000" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pages"><path d="M256 150 C204 120 128 118 62 142 L62 356 C128 332 204 334 256 364 C308 334 384 332 450 356 L450 142 C384 118 308 120 256 150 Z"/></clipPath>
+    <clipPath id="ball"><circle cx="256" cy="246" r="70"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="url(#sky)"/>
+
+  <!-- the cover, and the edges of the pages under the open spread -->
+  <path d="M256 398 C204 368 124 366 44 392 L44 164 L62 158 L62 356 C128 332 204 334 256 364 C308 334 384 332 450 356 L450 158 L468 164 L468 392 C388 366 308 368 256 398 Z" fill="#d7ff3e"/>
+  <path d="M256 384 C204 354 128 352 54 376 L54 168 L62 164 L62 356 C128 332 204 334 256 364 C308 334 384 332 450 356 L450 164 L458 168 L458 376 C384 352 308 354 256 384 Z" fill="#f6f3ea"/>
+
+  <!-- the two pages: mown grass -->
+  <g clip-path="url(#pages)">
+    <rect x="52" y="100" width="408" height="280" fill="#1f9d55"/>
+    <g fill="#24ad60">
+      <rect x="52" y="100" width="34" height="280"/>
+      <rect x="120" y="100" width="34" height="280"/>
+      <rect x="188" y="100" width="34" height="280"/>
+      <rect x="290" y="100" width="34" height="280"/>
+      <rect x="358" y="100" width="34" height="280"/>
+      <rect x="426" y="100" width="34" height="280"/>
+    </g>
+    <rect x="234" y="100" width="44" height="280" fill="url(#fold)"/>
+  </g>
+
+  <!-- the lines of the field, following the curve of the pages -->
+  <g fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M256 170 C206 142 136 140 80 158 L80 334 C136 316 206 318 256 346"/>
+    <path d="M256 170 C306 142 376 140 432 158 L432 334 C376 316 306 318 256 346"/>
+    <path d="M80 204 L128 194 L128 286 L80 298"/>
+    <path d="M432 204 L384 194 L384 286 L432 298"/>
+  </g>
+
+  <!-- the ball on the center spot -->
+  <ellipse cx="256" cy="322" rx="60" ry="11" fill="#000" opacity="0.3"/>
+  <circle cx="256" cy="246" r="70" fill="#fff"/>
+  <g clip-path="url(#ball)" fill="#0b1220">
+    <polygon points="256.0,213.0 224.6,235.8 236.6,272.7 275.4,272.7 287.4,235.8"/>
+    <polygon points="256.0,197.0 294.0,169.4 279.5,124.6 232.5,124.6 218.0,169.4"/>
+    <polygon points="302.6,230.9 340.6,258.5 378.7,230.9 364.2,186.1 317.1,186.1"/>
+    <polygon points="284.8,285.6 270.3,330.4 308.3,358.0 346.4,330.4 331.8,285.6"/>
+    <polygon points="227.2,285.6 180.2,285.6 165.6,330.4 203.7,358.0 241.7,330.4"/>
+    <polygon points="209.4,230.9 194.9,186.1 147.8,186.1 133.3,230.9 171.4,258.5"/>
+  </g>
+  <g fill="none" stroke="#0b1220" stroke-width="5" stroke-linecap="round">
+    <path d="M256.0 213.0 L256.0 197.0"/>
+    <path d="M287.4 235.8 L302.6 230.9"/>
+    <path d="M275.4 272.7 L284.8 285.6"/>
+    <path d="M236.6 272.7 L227.2 285.6"/>
+    <path d="M224.6 235.8 L209.4 230.9"/>
+  </g>
+  <circle cx="256" cy="246" r="70" fill="none" stroke="#0b1220" stroke-width="6"/>
+</svg>
