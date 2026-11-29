@@ -8,7 +8,7 @@
 // megabytes and changes far less often than the code, so it is not fetched
 // again every time the game is updated.
 
-const VERSION = 'readthegame-2cb5a0a483';
+const VERSION = 'readthegame-7b326dc75e';
 const ASSETS = [
   /* ASSETS:START */
   './',
