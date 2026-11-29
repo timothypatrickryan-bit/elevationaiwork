@@ -326,7 +326,7 @@ export function grown(app, params = {}, go) {
           })
           .join('')}
         </tbody></table></div>
-        <p style="margin-top:8px">These numbers count each brief the first time it is played. Matches that are played again count as practice. “In the game” is the rating he sees for that skill.</p>
+        <p style="margin-top:8px">These numbers count each brief the first time it is played. Matches that are played again count as practice. “In the game” is the rating the player sees for that skill.</p>
       </section>
       <section class="panel"><h2>Latest misses</h2>
         ${st.log.length ? `<ul class="missed">${st.log.slice(0, 15).map((m) => `<li>${esc(m.q)}<br><b style="color:var(--green)">${esc(m.right)}</b>${m.picked ? ` <span style="color:var(--dim)">answered: ${esc(m.picked)}</span>` : ''}</li>`).join('')}</ul>` : '<p>None yet.</p>'}
@@ -342,7 +342,7 @@ export function grown(app, params = {}, go) {
       </section>
       <section class="panel"><h2>How it works</h2>
         <p>Before each match there is a brief to read: a scouting report, a news story, an interview, a rule, a short story. There are ${TEXTS.length} of them, and they get longer and harder with each division. The match is then decided at six key moments. Each one is a question about the brief, tagged with one of six reading skills, and the brief stays open the whole time. Looking back at the text is encouraged.</p>
-        <p style="margin-top:8px">A right answer on the first try scores a goal or stops one. After a miss, the part of the brief to reread is marked and there is a second try. Every question ends with an explanation and the proof lit up in the text. Twice a match a “video review” asks him to find the sentence that proves an answer. Three words from each brief go into a word bank, which is practiced in penalty shootouts on a schedule: after one day, then three, seven, fourteen, and thirty.</p>
+        <p style="margin-top:8px">A right answer on the first try scores a goal or stops one. After a miss, the part of the brief to reread is marked and there is a second try. Every question ends with an explanation and the proof lit up in the text. Twice a match a “video review” asks for the sentence that proves an answer. Three words from each brief go into a word bank, which is practiced in penalty shootouts on a schedule: after one day, then three, seven, fourteen, and thirty.</p>
         <p style="margin-top:8px">Nothing is sent anywhere, and there are no ads or purchases. Club funds are earned only by playing.</p>
       </section>
     </div></div>`);

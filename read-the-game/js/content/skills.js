@@ -6,7 +6,7 @@
 //   name    the plain name, used on the grown-ups page
 //   kid     one line that says what the skill is
 //   tips    what the assistant coach says about it (half-time and after misses)
-//   parent  a suggestion for the grown-ups page
+//   parent  a suggestion for the grown-ups page (no "he" or "she": any child may be playing)
 
 export const SKILLS = [
   {
@@ -18,7 +18,7 @@ export const SKILLS = [
       'The answer is on the page. Find the line before you pick. Do not answer from memory.',
       'Wrong answers often use real words from the text in the wrong place. Check the sentence itself.',
     ],
-    parent: 'Ask “where does it say that?” and have him point to the line.',
+    parent: 'Ask “where does it say that?” and have them point to the line.',
   },
   {
     id: 'main',
@@ -40,7 +40,7 @@ export const SKILLS = [
       'The writer will not say it straight. Take a clue from the text, add what you already know, and connect them.',
       'An inference still needs a clue. If you cannot point to the line that made you think it, it is a guess.',
     ],
-    parent: 'When he reads or watches something, ask “how do you know?” after any conclusion he reaches.',
+    parent: 'After a game, a show, or an article, ask “how do you know?” about any conclusion they reach.',
   },
   {
     id: 'words',
@@ -51,7 +51,7 @@ export const SKILLS = [
       'Do not freeze on a hard word. Read the sentence around it, swap in your best guess, and check that it still makes sense.',
       'When a writer compares one thing to another, ask what the two things have in common.',
     ],
-    parent: 'When he meets a new word, have him guess from the sentence before anyone tells him.',
+    parent: 'When a new word comes up, have them guess from the sentence before anyone gives the meaning.',
   },
   {
     id: 'craft',
@@ -73,7 +73,7 @@ export const SKILLS = [
       'A claim needs backup. Numbers and things you can check are strong. “Everybody knows” is weak.',
       'Ask what the evidence really proves. One example does not prove a rule.',
     ],
-    parent: 'When he makes a case for something he wants, ask for his two best reasons and which one is strongest.',
+    parent: 'When they make a case for something they want, ask for the two best reasons and which one is strongest.',
   },
 ];
 

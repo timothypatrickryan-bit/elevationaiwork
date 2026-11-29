@@ -1,7 +1,7 @@
 # Read the Game
 
 A soccer manager game that builds reading comprehension, made for an
-eighth-grader who likes soccer more than he likes reading. It runs full screen
+eighth-grader who likes soccer more than reading. It runs full screen
 on an iPad from the Home Screen. There is no App Store step, no account, no ads
 and no tracking. Progress is saved on the iPad itself and nothing is sent
 anywhere.
@@ -137,7 +137,7 @@ brief's title, its headings, who is speaking, and every sentence. They play
 the way a video does, so they are heard even when the iPad is on silent, and
 they work offline. The recordings are computer-made speech (see Credits). A
 table is not read out (the voice says "Now read the table"), and neither are
-the questions: those are his to read.
+the questions: those are for the player to read.
 
 **For grown-ups:** press and hold the "For grown-ups" line on the title screen
 (or the gear on the club screen). That page shows minutes played per day, the

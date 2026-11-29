@@ -44,7 +44,7 @@ complains if they do not line up.
 
 A cup final also has `cup: true`, and its club is the division's cup opponent.
 
-`purpose` matters more than it looks. A reader who knows what he is reading
+`purpose` matters more than it looks. A reader who knows what the reading is
 *for* understands and remembers more, so every brief starts by saying it.
 
 Two optional fields tie the match to what the brief says:
@@ -79,7 +79,7 @@ tools/validate-content.mjs --units` shows exactly how a brief was cut. If a
 sentence is split in a wrong place (after an unusual abbreviation, for
 instance), reword it.
 
-Write in American English, as his school does. A club with a singular name
+Write in American English, as the player's school does. A club with a singular name
 takes a singular verb ("Pinecrest is the tallest team", "Copper Hill denies
 it"); a plural name takes a plural one ("Mill Creek Rovers have not lost").
 "They" and "their" in the next sentence are fine. Use *field*, *cleats*,
@@ -193,7 +193,7 @@ The traps we fell into, and that review caught:
   could actually make: true of another paragraph, the opposite of what the
   text says, or what a reader who skimmed would assume.
 - **A wrong choice that is true in real life.** "A goalkeeper may not pick up
-  a back pass" is a real rule, so a boy who knows soccer picks it. If such a
+  a back pass" is a real rule, so a player who knows soccer picks it. If such a
   choice stays, the explanation has to say why it does not answer *this*
   question.
 - **A question that can be answered without the text.** "Which poster backs
